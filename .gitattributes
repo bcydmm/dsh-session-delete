@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# 源码一律 LF；中文按 UTF-8 原样保存
+*.js    text eol=lf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.md    text eol=lf
+*.svg   text eol=lf
+*.txt   text eol=lf
