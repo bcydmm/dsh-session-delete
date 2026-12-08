@@ -1,0 +1,19 @@
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 日志与临时文件
+*.log
+*.tmp
+scratch/
+.scratch/
+
+# 本地调试产物
+probe*.js
+probe*.mjs
+test-*.mjs
