@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Adds \"Delete session permanently…\" to each session's ⋯ menu: the confirmation lists the log directory and size that will be removed, and needs an explicit acknowledgement. Deletion also clears the archived/pinned marks and the projection cache. The same operation is available as `/delete-session <session id>` in any chat and as the `session_delete` agent tool. Irreversible — use Archive session when you only need it out of the list."
+  }
+}
